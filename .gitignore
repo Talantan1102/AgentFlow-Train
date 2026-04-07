@@ -1,0 +1,25 @@
+# verl clone (each user clones independently)
+verl/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data
+data/*.parquet
+data/*.jsonl
+
+# Training outputs
+outputs/
+checkpoints/
+wandb/
+logs/
+
+# Environment
+.env
+*.swp
+.DS_Store
